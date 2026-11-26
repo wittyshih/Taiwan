@@ -1,6 +1,6 @@
 {
-  "date": "2026-10-08",
-  "generated_at": "2026-10-10T13:10:29.260360+08:00",
+  "date": "2026-11-26",
+  "generated_at": "2026-11-27T02:36:07.046821+08:00",
   "universe": "TWSE + TPEx",
   "rank": "daily percentage gain, top 300",
   "rules": {
@@ -11,15 +11,12 @@
     "volume_ratio_min": 3.2
   },
   "candidate_count": 300,
-  "evaluated_count": 300,
+  "volume_prefilter_pass_count": 3,
+  "evaluated_count": 3,
   "match_count": 0,
   "error_count": 0,
   "rejected_counts": {
-    "K not greater than D": 2,
-    "volume ratio below 3.2": 50,
-    "insufficient daily data": 228,
-    "insufficient KD periods": 11,
-    "history not up to date": 9
+    "K <= D in one or more periods": 3
   },
   "results": [],
   "errors": []
