@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-26",
-  "generated_at": "2026-11-27T02:36:07.046821+08:00",
+  "date": "2026-12-07",
+  "generated_at": "2026-12-08T06:10:55.816768+08:00",
   "universe": "TWSE + TPEx",
   "rank": "daily percentage gain, top 300",
   "rules": {
@@ -11,13 +11,129 @@
     "volume_ratio_min": 3.2
   },
   "candidate_count": 300,
-  "volume_prefilter_pass_count": 3,
-  "evaluated_count": 3,
-  "match_count": 0,
+  "volume_prefilter_pass_count": 16,
+  "evaluated_count": 16,
+  "match_count": 5,
   "error_count": 0,
   "rejected_counts": {
-    "K <= D in one or more periods": 3
+    "K <= D in one or more periods": 11
   },
-  "results": [],
+  "results": [
+    {
+      "code": "6865",
+      "name": "偉康科技",
+      "market": "TPEx",
+      "close": 37.5,
+      "volume": 504341.0,
+      "gain_pct": 9.9707,
+      "volume_ratio": 3.21,
+      "kd": {
+        "daily": {
+          "k": 44.541,
+          "d": 29.255
+        },
+        "weekly": {
+          "k": 56.709,
+          "d": 48.271
+        },
+        "monthly": {
+          "k": 12.778,
+          "d": 12.356
+        }
+      }
+    },
+    {
+      "code": "2923",
+      "name": "鼎固-KY",
+      "market": "TWSE",
+      "close": 36.15,
+      "volume": 232886.0,
+      "gain_pct": 9.8784,
+      "volume_ratio": 4.334,
+      "kd": {
+        "daily": {
+          "k": 71.211,
+          "d": 62.892
+        },
+        "weekly": {
+          "k": 49.161,
+          "d": 40.701
+        },
+        "monthly": {
+          "k": 54.052,
+          "d": 46.161
+        }
+      }
+    },
+    {
+      "code": "6245",
+      "name": "立端",
+      "market": "TPEx",
+      "close": 107.0,
+      "volume": 19291140.0,
+      "gain_pct": 9.8563,
+      "volume_ratio": 10.388,
+      "kd": {
+        "daily": {
+          "k": 71.032,
+          "d": 47.068
+        },
+        "weekly": {
+          "k": 63.716,
+          "d": 51.673
+        },
+        "monthly": {
+          "k": 49.304,
+          "d": 42.707
+        }
+      }
+    },
+    {
+      "code": "6690",
+      "name": "安碁資訊",
+      "market": "TPEx",
+      "close": 302.5,
+      "volume": 7816373.0,
+      "gain_pct": 7.8431,
+      "volume_ratio": 15.79,
+      "kd": {
+        "daily": {
+          "k": 89.112,
+          "d": 76.962
+        },
+        "weekly": {
+          "k": 79.941,
+          "d": 69.675
+        },
+        "monthly": {
+          "k": 61.757,
+          "d": 43.274
+        }
+      }
+    },
+    {
+      "code": "1259",
+      "name": "安心",
+      "market": "TPEx",
+      "close": 70.5,
+      "volume": 162846.0,
+      "gain_pct": 7.6336,
+      "volume_ratio": 8.579,
+      "kd": {
+        "daily": {
+          "k": 75.719,
+          "d": 73.987
+        },
+        "weekly": {
+          "k": 83.289,
+          "d": 78.91
+        },
+        "monthly": {
+          "k": 78.0,
+          "d": 60.576
+        }
+      }
+    }
+  ],
   "errors": []
 }
