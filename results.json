@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "generated_at": "2026-12-17T23:38:15.404696+08:00",
+  "generated_at": "2026-12-18T23:29:28.791691+08:00",
   "universe": "TWSE + TPEx",
   "rank": "daily percentage gain, top 300",
   "rules": {
@@ -16,9 +16,8 @@
   "match_count": 2,
   "error_count": 0,
   "rejected_counts": {
-    "volume ratio below 3.2": 15,
-    "K <= D in one or more periods": 4,
-    "history missing latest day": 1
+    "volume ratio below 3.2": 16,
+    "K <= D in one or more periods": 4
   },
   "results": [
     {
@@ -39,8 +38,8 @@
           "d": 63.669
         },
         "monthly": {
-          "k": 45.989,
-          "d": 37.984
+          "k": 44.966,
+          "d": 35.149
         }
       }
     },
@@ -55,15 +54,15 @@
       "kd": {
         "daily": {
           "k": 89.505,
-          "d": 78.142
+          "d": 78.141
         },
         "weekly": {
-          "k": 33.154,
-          "d": 28.361
+          "k": 32.52,
+          "d": 26.838
         },
         "monthly": {
-          "k": 48.675,
-          "d": 48.168
+          "k": 48.712,
+          "d": 48.119
         }
       }
     }
